@@ -10,3 +10,4 @@ Research Papers:
 
 [Wastewater surveillance to infer COVID-19 transmission: A systematic review - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0048969721051354)
 
+[Review on the contamination of wastewater by COVID-19 virus: Impact and treatment](https://www.sciencedirect.com/science/article/pii/S004896972035854X)
